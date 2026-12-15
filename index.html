@@ -1675,7 +1675,7 @@ var TERM_ROWS=[
     if (!op) return '시간 모름';
     var parts = op.textContent.split('·');
     if (parts.length < 2) return parts[0].trim();
-    return parts[0].replace(/\s+/g, ' ').trim() + '(' + parts[1].trim() + ')';
+    return parts[0].trim().split(' ')[0] + '(' + parts[1].trim() + ')';
   }
 
   function validate(inp) {
@@ -1883,9 +1883,8 @@ var TERM_ROWS=[
     var solar = r.solar;
     var lines = [
       '[2027 정밀 신년운세 주문]',
-      '입금자명: ' + (input.name || '') ,
+      '입금자명: ' + (input.name || ''),
       '생년월일시: ' + cal + ' ' + input.year + '년 ' + input.month + '월 ' + input.day + '일 ' + hourLabel,
-      '(양력 환산: ' + solar.y + '년 ' + solar.m + '월 ' + solar.d + '일)',
       '성별: ' + input.gender,
       '사주: ' + [r.pillars.year.kr, r.pillars.month.kr, r.pillars.day.kr, r.pillars.hour ? r.pillars.hour.kr : '시주모름'].join(' ') + ' (일간 ' + S.STEMS_KR[r.analysis.dayStem] + ')',
       '받으실 이메일: ' + (contact || ''),
