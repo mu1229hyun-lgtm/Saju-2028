@@ -220,11 +220,12 @@
   .luck-item{background:rgba(255,255,255,.035);border:1px solid var(--line2);border-radius:12px;padding:11px 12px}
   .luck-item span{display:block;font-size:10.5px;color:var(--muted2);letter-spacing:.06em}
   .luck-item b{display:block;font-size:14px;color:#f0e4c6;font-family:var(--serif);margin:2px 0 1px}
-  .luck-item em{font-style:normal;font-size:10.5px;color:var(--muted);line-height:1.5;display:block}
+  .luck-item em{font-style:normal;font-size:10.5px;color:var(--muted);line-height:1.5;display:block;margin-top:3px}
 
   .mini-cta{margin:22px 0 0;border:1px dashed rgba(230,200,138,.4);border-radius:18px;padding:18px;background:rgba(230,200,138,.05)}
   .mini-cta p{margin:0 0 13px;font-size:13px;color:#cfd6e4;line-height:1.8}
   .mini-cta p b{color:#f6e7bd}
+  .mini-cta .btn{width:100%}
   .res-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
   .res-actions .btn{padding:12px;font-size:13px}
 
@@ -1878,12 +1879,12 @@ var TERM_ROWS=[
         '받으실 이메일: ' + (contact || '') + '\n';
     }
     var input = r.input;
-    var cal = input.calendar === 'lunar' ? '음력' + (input.isLeap ? ' 윤달' : '') : '양력';
+    var cal = input.calendar === 'lunar' ? '음력' + (input.isLeap ? '(윤달)' : '') : '양력';
     var hourLabel = input.hour === '' ? '시간 모름' : hourLabelOf(input.hour);
     var solar = r.solar;
     var lines = [
       '[2027 정밀 신년운세 주문]',
-      '입금자명: ' + (input.name || ''),
+      '입금자명: ' + (payer || input.name || ''),
       '생년월일시: ' + cal + ' ' + input.year + '년 ' + input.month + '월 ' + input.day + '일 ' + hourLabel,
       '성별: ' + input.gender,
       '사주: ' + [r.pillars.year.kr, r.pillars.month.kr, r.pillars.day.kr, r.pillars.hour ? r.pillars.hour.kr : '시주모름'].join(' ') + ' (일간 ' + S.STEMS_KR[r.analysis.dayStem] + ')',
