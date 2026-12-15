@@ -22,11 +22,11 @@
     --sans:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:clip}
   body{
     margin:0;background:var(--bg);color:var(--txt);font-family:var(--sans);
     font-size:15px;line-height:1.7;letter-spacing:-.01em;
-    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;overflow-x:clip;
   }
   body::before{
     content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
@@ -56,7 +56,8 @@
 
   /* ---------- 히어로 ---------- */
   .hero{position:relative;padding:26px 0 10px;text-align:left}
-  .hero .ring{position:absolute;right:-70px;top:-26px;width:290px;height:290px;opacity:.55;pointer-events:none}
+  .hero .ring{position:absolute;right:-72px;top:-18px;width:270px;height:270px;opacity:.38;pointer-events:none;
+    -webkit-mask-image:linear-gradient(200deg,#000 30%,transparent 78%);mask-image:linear-gradient(200deg,#000 30%,transparent 78%)}
   .eyebrow{font-size:11px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin:0 0 12px}
   .hero h1{font-size:clamp(29px,8.4vw,40px);line-height:1.32;margin:0 0 14px;position:relative}
   .hero h1 em{font-style:normal;background:linear-gradient(100deg,#f6e7bd,#e6c88a 45%,#b08c46);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -201,8 +202,8 @@
   .ring-score{--p:70;flex:0 0 auto;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;position:relative;
     background:conic-gradient(#e6c88a calc(var(--p)*1%), rgba(255,255,255,.09) 0);}
   .ring-score::before{content:"";position:absolute;inset:6px;border-radius:50%;background:#0b101c}
-  .ring-score b{position:relative;font-size:21px;font-family:var(--serif);color:#f6e7bd}
-  .ring-score i{position:relative;font-style:normal;font-size:9px;color:var(--muted);margin-left:1px}
+  .ring-score b{position:relative;font-size:21px;font-family:var(--serif);color:#f6e7bd;display:flex;align-items:baseline;gap:1px}
+  .ring-score i{position:relative;font-style:normal;font-size:9.5px;color:var(--muted);font-family:var(--sans)}
   .f-lead{font-size:13.5px;color:#cfd6e4;line-height:1.85;margin:0 0 16px}
   .f-row{display:grid;gap:4px;padding:13px 0;border-top:1px solid rgba(255,255,255,.09)}
   .f-k{font-size:12px;color:var(--gold);letter-spacing:.06em;display:flex;align-items:center;gap:7px}
@@ -248,11 +249,12 @@
   .price-row .now small{font-size:15px;margin-left:2px}
   .price-row .off{font-size:11px;color:#1b1508;background:linear-gradient(180deg,#f4e2b6,#dfba72);border-radius:6px;padding:3px 7px;font-weight:700}
   .price-note{font-size:11.5px;color:var(--muted2);margin:0 0 18px}
-  .prod-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:9px}
-  .prod-list li{display:flex;gap:9px;font-size:13px;color:#cdd5e3;line-height:1.7}
-  .prod-list li::before{content:"✓";color:var(--gold);font-size:11px;flex:0 0 16px;height:16px;border-radius:50%;
-    border:1px solid var(--line);display:grid;place-items:center;margin-top:4px}
-  .prod-list li b{color:#f0e4c6;font-weight:600}
+  .prod-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:10px}
+  .prod-list li{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#cdd5e3;line-height:1.72}
+  .prod-list .tick{flex:0 0 17px;height:17px;border-radius:50%;border:1px solid var(--line);color:var(--gold);
+    font-size:10px;display:grid;place-items:center;margin-top:3px;line-height:1}
+  .prod-list p{margin:0}
+  .prod-list b{color:#f0e4c6;font-weight:600}
   .buy-box{background:rgba(0,0,0,.3);border:1px solid var(--line2);border-radius:16px;padding:16px}
   .buy-box .btn{width:100%}
   .buy-alt{display:flex;gap:8px;margin-top:8px}
@@ -441,16 +443,16 @@
         <p class="price-note">무료 요약에서 멈춘 부분을, 당신의 사주로 끝까지 풀어드립니다.</p>
 
         <ul class="prod-list">
-          <li><b>사주 원국 정밀 해석</b> — 지장간·십성·12운성까지 네 기둥 전부</li>
-          <li><b>신강·신약과 용신·희신</b> — 내게 부족한 기운과 채우는 법</li>
-          <li><b>대운 10년 흐름표</b> — 앞으로 10년의 큰 물줄기와 전환점</li>
-          <li><b>2027 정미년 총운</b> — 상반기·하반기 흐름과 주의 시기</li>
-          <li><b>2027 월별 재물운 12개월</b> — 돈이 들어오는 달, 새는 달</li>
-          <li><b>직업·이직·사업운</b> — 움직여야 하는 시기와 남아야 하는 시기</li>
-          <li><b>애정·인연운</b> — 만남·결혼·관계 정리의 시기</li>
-          <li><b>건강·체력 관리</b> — 약해지기 쉬운 장기와 생활 습관</li>
-          <li><b>맞춤 개운법</b> — 색·방위·습관·아이템 처방</li>
-          <li><b>2027 택일</b> — 이사·계약·새 일에 좋은 날</li>
+          <li><span class="tick">✓</span><p><b>사주 원국 정밀 해석</b> — 지장간·십성·12운성까지 네 기둥 전부</p></li>
+          <li><span class="tick">✓</span><p><b>신강·신약과 용신·희신</b> — 내게 부족한 기운과 채우는 법</p></li>
+          <li><span class="tick">✓</span><p><b>대운 10년 흐름표</b> — 앞으로 10년의 큰 물줄기와 전환점</p></li>
+          <li><span class="tick">✓</span><p><b>2027 정미년 총운</b> — 상반기·하반기 흐름과 주의 시기</p></li>
+          <li><span class="tick">✓</span><p><b>2027 월별 재물운 12개월</b> — 돈이 들어오는 달, 새는 달</p></li>
+          <li><span class="tick">✓</span><p><b>직업·이직·사업운</b> — 움직여야 하는 시기와 남아야 하는 시기</p></li>
+          <li><span class="tick">✓</span><p><b>애정·인연운</b> — 만남·결혼·관계 정리의 시기</p></li>
+          <li><span class="tick">✓</span><p><b>건강·체력 관리</b> — 약해지기 쉬운 장기와 생활 습관</p></li>
+          <li><span class="tick">✓</span><p><b>맞춤 개운법</b> — 색·방위·습관·아이템 처방</p></li>
+          <li><span class="tick">✓</span><p><b>2027 택일</b> — 이사·계약·새 일에 좋은 날</p></li>
         </ul>
 
         <div class="buy-box">
@@ -1031,8 +1033,8 @@ var TERM_ROWS=[
   /* ---------- 오행 · 십성 ---------- */
   function elementScores(pillars) {
     var scores = [0, 0, 0, 0, 0];
-    var posW = [1.0, 1.2, 1.0, 1.0];       // 년 월 일 시(천간)
-    var brW = [0.9, 1.5, 1.2, 0.9];        // 년 월 일 시(지지)
+    var posW = [0.9, 1.1, 1.0, 0.9];       // 년 월 일 시(천간)
+    var brW = [0.8, 2.0, 1.2, 0.9];        // 년 월 일 시(지지) — 월령의 비중을 가장 크게
     var list = [pillars.year, pillars.month, pillars.day, pillars.hour];
     for (var i = 0; i < 4; i++) {
       var p = list[i];
@@ -1102,8 +1104,8 @@ var TERM_ROWS=[
       order.sort(function (a, b) { return pct[a] - pct[b]; });
       need = order[0];
     } else {
-      var cands2 = [me, (me + 4) % 5];
-      need = pct[cands2[0]] >= pct[cands2[1]] ? cands2[0] : cands2[1];
+      // 신약: 인성과 비겁 중 더 얇은 쪽을 채운다
+      need = pct[(me + 4) % 5] <= pct[me] ? (me + 4) % 5 : me;
     }
 
     // 오행 순위
@@ -1398,6 +1400,14 @@ var TERM_ROWS=[
     '정인': '나를 낳아주는 기운. 배움·보호·문서'
   };
 
+  var GROUP_INFO = {
+    '비겁': '나와 같은 기운으로 자립심과 경쟁심',
+    '식상': '내가 낳은 기운으로 재능을 밖으로 꺼내는 힘',
+    '재성': '내가 다스리는 기운으로 현실의 재물과 성과',
+    '관성': '나를 세우는 기운으로 직장과 책임',
+    '인성': '나를 낳아주는 기운으로 배움과 보호'
+  };
+
   var STRENGTH_TEXT = {
     '태강': '기운이 넘칩니다. 다만 넘치는 기운은 안으로만 돌면 고집이 되니, 밖으로 써야 돈과 사람이 됩니다.',
     '신강': '중심이 단단한 편입니다. 밀어붙이는 힘이 있으니, 그 힘을 어디에 쓸지가 운의 크기를 정합니다.',
@@ -1525,7 +1535,7 @@ var TERM_ROWS=[
 
   global.SajuContent = {
     DAY_MASTER: DAY_MASTER, ELEM_INFO: ELEM_INFO, ELEM_TIP: ELEM_TIP,
-    SIPSUNG_INFO: SIPSUNG_INFO, STRENGTH_TEXT: STRENGTH_TEXT, compose: compose, fortuneBand: fortuneBand
+    SIPSUNG_INFO: SIPSUNG_INFO, GROUP_INFO: GROUP_INFO, STRENGTH_TEXT: STRENGTH_TEXT, compose: compose, fortuneBand: fortuneBand
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = global.SajuContent;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -1534,7 +1544,8 @@ var TERM_ROWS=[
 <script>
 (function () {
   'use strict';
-  var S = window.Saju, C = window.SajuContent;
+  var G = typeof window !== 'undefined' ? window : globalThis;
+  var S = G.Saju, C = G.SajuContent;
   var $ = function (s, el) { return (el || document).querySelector(s); };
   var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
 
@@ -1662,7 +1673,9 @@ var TERM_ROWS=[
     var op = null;
     Array.prototype.forEach.call($('#hour').options, function (o) { if (o.value === String(v)) op = o; });
     if (!op) return '시간 모름';
-    return op.textContent.split('·')[0].trim();
+    var parts = op.textContent.split('·');
+    if (parts.length < 2) return parts[0].trim();
+    return parts[0].replace(/\s+/g, ' ').trim() + '(' + parts[1].trim() + ')';
   }
 
   function validate(inp) {
@@ -1706,7 +1719,7 @@ var TERM_ROWS=[
       '</div>';
   }
 
-  function render(r) {
+  function buildResultHTML(r) {
     var c = C.compose(r);
     var p = r.pillars, a = r.analysis, f = r.fortune;
     var dm = c.dayMaster;
@@ -1756,7 +1769,7 @@ var TERM_ROWS=[
     html += '<div class="block">' +
       '<h3 class="block-title">십성의 분포 <span>十星</span></h3>' +
       '<div class="sipsung">' + c.sipsungRows.map(function (s) {
-        return '<div class="ss" title="' + esc(C.SIPSUNG_INFO[s.name] || '') + '"><b>' + s.pct + '<i>%</i></b><span>' + s.name + '</span><em>' + s.key + '</em></div>';
+        return '<div class="ss" title="' + esc((C.GROUP_INFO || {})[s.name] || '') + '"><b>' + s.pct + '<i>%</i></b><span>' + s.name + '</span><em>' + s.key + '</em></div>';
       }).join('') + '</div>' +
       '<p class="block-text">' + esc(strongestSipsung(c.sipsungRows)) + '</p>' +
       '</div>';
@@ -1771,7 +1784,7 @@ var TERM_ROWS=[
       '<div><h4>조심할 결</h4><ul class="caution">' + dm.caution.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>' +
       '</div>' +
       '<div class="meter-wrap">' +
-      '<div class="meter-head"><span>신강 · 신약</span><b>' + a.strength + ' <i>' + Math.round(a.support) + '%</i></b></div>' +
+      '<div class="meter-head"><span>신강 · 신약</span><b>' + a.strength + ' <i>지지도 ' + Math.round(a.support) + '%</i></b></div>' +
       '<div class="meter"><span style="width:0%"></span></div>' +
       '<p class="meter-note">' + esc(c.strengthLine) + '</p>' +
       '</div>' +
@@ -1782,7 +1795,7 @@ var TERM_ROWS=[
       '<div class="f-head">' +
       '<div><div class="res-eyebrow">2027 丁未年 · 신년운세</div>' +
       '<h3 class="f-title">' + esc(c.totalBand.label) + '</h3></div>' +
-      '<div class="ring-score" style="--p:' + f.total + '"><b>' + f.total + '</b><i>점</i></div>' +
+      '<div class="ring-score" style="--p:' + f.total + '"><b>' + f.total + '<i>점</i></b></div>' +
       '</div>' +
       '<p class="f-lead">' + esc(c.totalText[0]) + '</p>' +
       '<div class="f-row"><div class="f-k">총운</div><div class="f-v">' + esc(c.totalText[1]) + '</div></div>' +
@@ -1813,8 +1826,13 @@ var TERM_ROWS=[
       '<button class="btn btn-ghost" id="shareBtn" type="button">결과 링크 복사</button>' +
       '</div>';
 
+    return html;
+  }
+
+  function render(r) {
+    var a = r.analysis;
     var host = $('#result');
-    host.innerHTML = html;
+    host.innerHTML = buildResultHTML(r);
     host.hidden = false;
     state.result = r;
 
@@ -1830,7 +1848,7 @@ var TERM_ROWS=[
     requestAnimationFrame(function () {
       $$('.bar-fill', host).forEach(function (el) { el.style.width = el.getAttribute('data-w') + '%'; });
       var m = $('.meter span', host);
-      if (m) m.style.width = a.strengthScore + '%';
+      if (m) m.style.width = Math.max(6, Math.min(97, a.support)) + '%';
       host.classList.add('shown');
     });
 
@@ -1843,7 +1861,7 @@ var TERM_ROWS=[
     var top = rows.slice().sort(function (a, b) { return b.pct - a.pct; })[0];
     var low = rows.slice().sort(function (a, b) { return a.pct - b.pct; })[0];
     return top.name + '의 기운이 ' + top.pct + '%로 가장 두텁고, ' + low.name + '은 ' + low.pct + '%로 얇습니다. ' +
-      (C.SIPSUNG_INFO[top.name] || '') + ' 쪽이 삶의 주된 무대가 되고, ' + (C.SIPSUNG_INFO[low.name] || '') + ' 쪽은 의식해서 채워야 하는 영역입니다.';
+      ((C.GROUP_INFO || {})[top.name] || '') + ' 쪽이 삶의 주된 무대가 되고, ' + ((C.GROUP_INFO || {})[low.name] || '') + ' 쪽은 의식해서 채워야 하는 영역입니다.';
   }
 
   /* ---------- 주문 양식 ---------- */
@@ -1989,6 +2007,8 @@ var TERM_ROWS=[
     } else {
       $$('.reveal').forEach(function (el) { el.classList.add('in'); });
     }
+    // 안전장치: 어떤 이유로 관찰이 늦어도 1.5초 뒤에는 모두 보이게
+    setTimeout(function () { $$('.reveal').forEach(function (el) { el.classList.add('in'); }); }, 1500);
 
     // 결제 링크에 현재 페이지 정보 남기기(유입 경로 확인용)
     $$('a[data-pay]').forEach(function (a) {
@@ -2000,8 +2020,13 @@ var TERM_ROWS=[
     updateOrderForm(null);
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+  }
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { buildResultHTML: buildResultHTML, validate: validate, orderText: orderText };
+  }
 })();
 
 </script>
