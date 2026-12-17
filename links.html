@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>꿀템저장소 | 살림·자취 꿀템 모음 ✨</title>
-<meta name="description" content="인기 리뷰로 화제인 살림·자취 아이디어템 모음. 영상에서 본 제품을 한 곳에서 바로 확인하세요.">
+<title>꿀템저장소 | 일상을 편하게 만드는 꿀템 모음</title>
+<meta name="description" content="이런 것도 있었어? 일상을 편하게 만드는 아이디어템·인기템을 번호별로 한눈에 모았습니다.">
 <meta name="theme-color" content="#FBFBF8">
-<meta property="og:title" content="꿀템저장소 | 살림·자취 꿀템 모음 ✨">
-<meta property="og:description" content="인기 리뷰로 화제인 살림·자취 아이디어템 모음">
+<meta property="og:title" content="꿀템저장소 | 일상을 편하게 만드는 꿀템 모음">
+<meta property="og:description" content="신기한 아이디어템 & 인기 꿀템을 번호별로 한눈에">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="https://mu1229hyun-lgtm.github.io/Saju-2028/links.html">
@@ -20,15 +20,12 @@
     --ink-soft:#3D4B45;
     --muted:#79877F;
     --sage:#2F5E4E;
-    --sage-deep:#24493D;
     --sage-soft:#E9F0EC;
     --sage-line:#D8E4DC;
     --coral:#E8755A;
-    --coral-soft:#FDEDE8;
     --line:#ECEFEA;
-    --shadow:0 12px 30px -22px rgba(31,58,47,.45);
-    --shadow-hover:0 18px 38px -22px rgba(31,58,47,.5);
-    --radius:22px;
+    --radius:16px;
+    --thumb:84px;
     --sans:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -41,121 +38,128 @@
   body::before{
     content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
     background:
-      radial-gradient(90% 42% at 50% -6%, rgba(47,94,78,.12), transparent 70%),
-      radial-gradient(70% 30% at 100% 100%, rgba(232,117,90,.09), transparent 70%),
-      linear-gradient(180deg,#FCFCF9 0%, #FBFBF8 40%, #FAFAF6 100%);
+      radial-gradient(80% 34% at 50% -8%, rgba(47,94,78,.10), transparent 70%),
+      linear-gradient(180deg,#FCFCF9 0%, #FBFBF8 45%, #FAFAF6 100%);
   }
   a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%;height:auto}
-  .wrap{width:100%;max-width:480px;margin:0 auto;padding:0 18px calc(46px + env(safe-area-inset-bottom))}
+  img{display:block;max-width:100%}
+  button{font:inherit;color:inherit}
+  .wrap{width:100%;max-width:544px;margin:0 auto;padding:0 16px calc(38px + env(safe-area-inset-bottom))}
 
-  /* ---------- header ---------- */
-  .hero{padding:34px 0 20px;text-align:center}
+  /* ---------- profile ---------- */
+  .profile{padding:22px 0 14px;text-align:center}
   .avatar{
-    width:86px;height:86px;margin:0 auto 16px;border-radius:50%;
-    background:var(--sage);
-    display:grid;place-items:center;
-    box-shadow:0 0 0 5px #fff, 0 14px 26px -16px rgba(36,73,61,.6);
+    width:66px;height:66px;margin:0 auto 12px;border-radius:50%;
+    background:var(--sage);display:grid;place-items:center;
+    box-shadow:0 0 0 4px #fff, 0 12px 22px -16px rgba(36,73,61,.7);
   }
-  .avatar svg{width:52px;height:52px;display:block}
-  .brand{
-    display:inline-flex;align-items:center;gap:6px;
-    font-size:24px;font-weight:800;letter-spacing:-.045em;color:var(--ink);
-    margin:0;
+  .avatar svg{width:38px;height:38px;display:block}
+  .profile h1{
+    margin:0;font-size:20px;font-weight:800;letter-spacing:-.045em;
+    display:inline-flex;align-items:center;gap:5px;color:var(--ink);
   }
-  .brand .dot{width:6px;height:6px;border-radius:50%;background:var(--coral);display:inline-block;margin-bottom:8px}
-  .role{
-    display:inline-block;margin-top:7px;padding:4px 11px;border-radius:999px;
-    font-size:11.5px;font-weight:600;color:var(--sage);
-    background:var(--sage-soft);border:1px solid var(--sage-line);letter-spacing:-.01em;
+  .profile h1 .dot{width:5px;height:5px;border-radius:50%;background:var(--coral);display:inline-block;margin-bottom:6px}
+  .tagline{
+    margin:7px auto 0;max-width:310px;font-size:13px;line-height:1.58;
+    color:var(--ink-soft);font-weight:500;word-break:keep-all;text-wrap:balance;
   }
-  .tagline{margin:11px auto 0;max-width:330px;font-size:13.5px;line-height:1.62;color:var(--ink-soft);font-weight:500;
-    word-break:keep-all;text-wrap:balance}
-  .guide{
-    margin:14px auto 0;display:inline-flex;align-items:center;gap:6px;
-    font-size:12.5px;font-weight:600;color:var(--coral);
-  }
-  .chips{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
-  .chips li{
-    font-size:11.5px;font-weight:500;color:var(--muted);
-    background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;
-  }
+  .guide{margin:9px 0 0;font-size:12px;font-weight:700;color:var(--coral);letter-spacing:-.02em}
 
-  /* ---------- disclosure ---------- */
+  /* ---------- notice ---------- */
   .notice{
-    margin:20px 0 0;padding:11px 13px;border-radius:14px;
+    margin:14px 0 12px;padding:9px 11px;border-radius:12px;
     background:var(--sage-soft);border:1px solid var(--sage-line);
-    font-size:11.5px;line-height:1.65;color:#476054;letter-spacing:-.015em;
-    word-break:keep-all;
-    display:flex;gap:7px;align-items:flex-start;
+    font-size:11.3px;line-height:1.62;color:#476054;letter-spacing:-.015em;
+    word-break:keep-all;display:flex;gap:6px;align-items:flex-start;
   }
-  .notice svg{flex:0 0 14px;width:14px;height:14px;margin-top:1px}
+  .notice svg{flex:0 0 13px;width:13px;height:13px;margin-top:2px}
+  .notice span{display:block}
 
-  /* ---------- section ---------- */
-  .section-head{display:flex;align-items:flex-end;justify-content:space-between;margin:28px 2px 13px}
-  .eyebrow{
-    display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;
-    color:var(--coral);margin-bottom:5px;
+  /* ---------- filters ---------- */
+  .filters{
+    position:sticky;top:0;z-index:5;
+    display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;
+    margin:0 -16px;padding:9px 16px 10px;
+    background:rgba(251,251,248,.94);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(236,239,234,.9);
   }
-  .section-head h2{margin:0;font-size:17px;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
-  .section-head h2 span{color:var(--sage)}
-  .section-head .count{font-size:11.5px;color:var(--muted);font-weight:600;padding-bottom:2px}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;
+    height:34px;padding:0 13px;border-radius:999px;cursor:pointer;
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+    font-size:12.4px;font-weight:700;letter-spacing:-.025em;
+    transition:background .16s ease,color .16s ease,border-color .16s ease;
+  }
+  .chip em{font-style:normal;font-size:10.8px;font-weight:600;opacity:.6}
+  .chip[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:#fff}
+  .chip[aria-pressed="true"] em{opacity:.8}
+  .chip:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
 
-  /* ---------- cards ---------- */
-  .list{display:grid;gap:15px;margin:0;padding:0;list-style:none}
-  .card{
-    display:block;background:var(--card);border-radius:var(--radius);
-    box-shadow:var(--shadow);border:1px solid rgba(236,239,234,.9);
+  /* ---------- list ---------- */
+  .list{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+  .item[hidden]{display:none !important}
+  .row{
+    display:flex;align-items:center;gap:12px;
+    padding:9px;border-radius:var(--radius);
+    background:var(--card);border:1px solid var(--line);
+    box-shadow:0 10px 22px -20px rgba(31,58,47,.55);
+    transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+  }
+  .row:active{transform:scale(.988);border-color:var(--sage-line)}
+  .row:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+  @media (hover:hover){
+    .row:hover{border-color:var(--sage-line);box-shadow:0 16px 28px -20px rgba(31,58,47,.6)}
+  }
+  .thumb{
+    position:relative;flex:0 0 var(--thumb);
+    width:var(--thumb);height:var(--thumb);
+    border-radius:12px;overflow:hidden;background:var(--sage-soft);
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:center}
+  .txt{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .ttl{
+    display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
     overflow:hidden;
-    transition:transform .18s ease, box-shadow .18s ease;
+    font-size:14.6px;font-weight:700;line-height:1.38;
+    letter-spacing:-.032em;color:var(--ink);word-break:keep-all;
   }
-  .card:active{transform:scale(.985);box-shadow:var(--shadow-hover)}
-  .thumb{position:relative;display:block;background:var(--sage-soft)}
-  .thumb img{width:100%;aspect-ratio:1/1;object-fit:cover}
   .num{
-    position:absolute;top:11px;left:11px;
-    min-width:31px;height:31px;padding:0 8px;border-radius:999px;
-    display:inline-grid;place-items:center;
-    font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--sage);
-    background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
-    border:1px solid rgba(47,94,78,.14);
+    font-size:11.8px;font-weight:800;color:var(--coral);
+    letter-spacing:.01em;margin-right:5px;font-variant-numeric:tabular-nums;
   }
-  .tag-on-img{
-    position:absolute;top:11px;right:11px;
-    font-size:10.5px;font-weight:700;color:#7A3B29;
-    background:rgba(253,237,232,.95);border:1px solid rgba(232,117,90,.22);
-    padding:5px 9px;border-radius:999px;backdrop-filter:blur(6px);
+  .desc{
+    margin:0;font-size:12.2px;line-height:1.45;color:var(--muted);
+    letter-spacing:-.018em;word-break:keep-all;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
-  .body{padding:15px 16px 16px}
-  .body h3{margin:0 0 6px;font-size:15px;font-weight:700;line-height:1.42;letter-spacing:-.03em;color:var(--ink)}
-  .desc{margin:0;font-size:12.8px;line-height:1.66;color:var(--muted);letter-spacing:-.018em;word-break:keep-all}
-  .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
-  .price{font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
-  .price i{font-style:normal;font-size:11px;font-weight:600;color:var(--muted);margin-left:4px}
-  .cta{
-    display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;
-    height:38px;padding:0 14px;border-radius:11px;
-    background:var(--sage);color:#fff;
-    font-size:12.5px;font-weight:700;letter-spacing:-.02em;
-    box-shadow:0 8px 16px -12px rgba(36,73,61,.9);
+  .price{
+    font-size:13px;font-weight:800;color:var(--sage);letter-spacing:-.03em;
+    font-variant-numeric:tabular-nums;
   }
-  .cta .arr{font-size:13px;transform:translateY(-.5px)}
-  .price-note{margin:15px 0 0;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+  .price i{font-style:normal;font-size:10.6px;font-weight:600;color:var(--muted);margin-left:5px;letter-spacing:-.01em}
+  .chev{
+    flex:0 0 18px;width:18px;height:18px;display:grid;place-items:center;
+    color:#A9B5AE;
+  }
+  .chev svg{width:9px;height:9px}
 
   /* ---------- footer ---------- */
-  .foot{
-    margin-top:34px;padding-top:22px;border-top:1px solid var(--line);
-    text-align:center;
-  }
-  .foot .fb{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;letter-spacing:-.04em;color:var(--sage)}
+  .note{margin:16px 0 0;font-size:11.2px;line-height:1.7;color:var(--muted);text-align:center;word-break:keep-all}
+  .foot{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);text-align:center}
+  .foot .fb{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;letter-spacing:-.04em;color:var(--sage)}
   .foot .fb .spark{color:var(--coral)}
-  .foot p{margin:9px 0 0;font-size:11px;line-height:1.75;color:var(--muted)}
-  .foot .law{margin-top:12px;font-size:10.5px;line-height:1.7;color:#8B978F;word-break:keep-all}
+  .foot .law{margin:8px 0 0;font-size:10.4px;line-height:1.7;color:#8B978F;word-break:keep-all}
 
   @media (min-width:430px){
-    .brand{font-size:26px}
-    .body h3{font-size:15.5px}
-    .desc{font-size:13px}
+    :root{--thumb:92px}
+    .profile h1{font-size:21px}
+    .tagline{font-size:13.4px}
+    .ttl{font-size:15px}
+    .desc{font-size:12.6px}
+    .price{font-size:13.6px}
+    .list{gap:9px}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important;animation:none !important}
@@ -165,7 +169,7 @@
 <body>
 <div class="wrap">
 
-  <header class="hero">
+  <header class="profile">
     <div class="avatar" aria-hidden="true">
       <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M22.2 26.6a9.8 9.8 0 0 1 19.6 0" stroke="#F6F1E4" stroke-width="3" stroke-linecap="round"/>
@@ -174,297 +178,239 @@
         <path d="M21 42.4h22" stroke="#2F5E4E" stroke-opacity=".32" stroke-width="1.7"/>
       </svg>
     </div>
-    <h1 class="brand">꿀템저장소<span class="dot" aria-hidden="true"></span></h1>
-    <div><span class="role">살림 · 자취 꿀템 큐레이터</span></div>
-    <p class="tagline">인기 리뷰로 화제인 살림·자취 아이디어템 모음&nbsp;✨</p>
-    <p class="guide">영상에서 본 제품은 아래에서 확인 👇</p>
-    <ul class="chips">
-      <li>가성비 추천</li>
-      <li>인기 리뷰 모음</li>
-      <li>매주 업데이트</li>
-    </ul>
-
-    <p class="notice">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.2" stroke="#4A6B5C" stroke-width="1.6"/><path d="M12 10.6v5.2M12 7.6v.4" stroke="#4A6B5C" stroke-width="1.9" stroke-linecap="round"/></svg>
-      <span>※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
-    </p>
+    <h1>꿀템저장소<span class="dot" aria-hidden="true"></span></h1>
+    <p class="tagline">이런 것도 있었어? 👀 일상을 편하게 만드는 꿀템 &amp; 인기템 모음</p>
+    <p class="guide">궁금한 번호를 눌러 보세요 ↓</p>
   </header>
 
-  <div class="section-head">
-    <div>
-      <span class="eyebrow">CHRISTMAS PICKS</span>
-      <h2>크리스마스 특집 <span>3</span></h2>
-    </div>
-    <span class="count">D-8 시즌 한정</span>
-  </div>
+  <p class="notice">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.2" stroke="#4A6B5C" stroke-width="1.6"/><path d="M12 10.6v5.2M12 7.6v.4" stroke="#4A6B5C" stroke-width="1.9" stroke-linecap="round"/></svg>
+    <span>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </p>
+
+  <nav class="filters" aria-label="카테고리 선택">
+    <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <em>11</em></button>
+    <button class="chip" type="button" data-filter="xmas" aria-pressed="false">크리스마스 <em>3</em></button>
+    <button class="chip" type="button" data-filter="idea" aria-pressed="false">아이디어템 <em>3</em></button>
+    <button class="chip" type="button" data-filter="popular" aria-pressed="false">인기템 <em>5</em></button>
+  </nav>
 
   <ul class="list">
 
-    <li>
-      <a class="card" href="https://link.coupang.com/a/jydOmpA3mC" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="루미에르 크리스마스 스노우볼 오르골 워터볼 무드등 - 쿠팡에서 보기">
+    <li class="item" data-cat="xmas">
+      <a class="row" href="https://link.coupang.com/a/jydOmpA3mC" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="루미에르 크리스마스 스노우볼 오르골 워터볼 무드등 - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/xmas-globe.webp" type="image/webp">
-            <img src="assets/products/xmas-globe.jpg" alt="루미에르 크리스마스 스노우볼 오르골 워터볼 무드등 (연출 이미지)" width="900" height="900" loading="lazy" decoding="async">
+            <img src="assets/products/xmas-globe.jpg" alt="루미에르 크리스마스 스노우볼 오르골 워터볼 무드등 (연출 이미지)" width="900" height="900" loading="eager" decoding="async">
           </picture>
-          <span class="num">01</span>
-          <span class="tag-on-img">스노우볼 오르골</span>
         </span>
-        <span class="body">
-          <h3>루미에르 크리스마스 스노우볼 오르골 워터볼 무드등</h3>
-          <p class="desc">버튼을 누르면 눈이 내리고 오르골 음악까지. 거실에 하나 두면 크리스마스 분위기가 완성되는 LED 스노우볼 무드등.</p>
-          <span class="meta">
-            <span class="price">25,600원<i>32% 할인</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[011]</span>누르면 눈 내리는 오르골 무드등</span>
+          <span class="desc">버튼 한 번에 눈과 오르골 음악까지</span>
+          <span class="price">25,600원<i>32% 할인</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
-    <li>
-      <a class="card" href="https://link.coupang.com/a/jyd2HOtUce" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="포근크리스마스망토 2개세트 - 쿠팡에서 보기">
+    <li class="item" data-cat="xmas">
+      <a class="row" href="https://link.coupang.com/a/jyd2HOtUce" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="2개세트 포근크리스마스망토 촬영소품 - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/xmas-cape.webp" type="image/webp">
-            <img src="assets/products/xmas-cape.jpg" alt="2개세트 포근크리스마스망토 (연출 이미지)" width="900" height="900" loading="lazy" decoding="async">
+            <img src="assets/products/xmas-cape.jpg" alt="2개세트 포근크리스마스망토 (연출 이미지)" width="900" height="900" loading="eager" decoding="async">
           </picture>
-          <span class="num">02</span>
-          <span class="tag-on-img">2개 세트</span>
         </span>
-        <span class="body">
-          <h3>[2개세트] 포근크리스마스망토 촬영소품</h3>
-          <p class="desc">산타 망토가 2개나 들어 있는 세트. 온 가족이 같이 입고 크리스마스 사진·단체 행사에 쓰기 좋은 포근한 망토.</p>
-          <span class="meta">
-            <span class="price">12,250원<i>27% 할인</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[010]</span>산타 망토 2개로 가족사진 완성</span>
+          <span class="desc">온 가족 단체 촬영용 2개 세트</span>
+          <span class="price">12,250원<i>27% 할인</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
-    <li>
-      <a class="card" href="https://link.coupang.com/a/jyd4Qh9ACi" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="아티나 2인용 눈썰매 - 쿠팡에서 보기">
+    <li class="item" data-cat="xmas">
+      <a class="row" href="https://link.coupang.com/a/jyd4Qh9ACi" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="아티나 2인용 눈썰매 - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/xmas-sled.webp" type="image/webp">
-            <img src="assets/products/xmas-sled.jpg" alt="아티나 2인용 눈썰매 (연출 이미지)" width="900" height="900" loading="lazy" decoding="async">
+            <img src="assets/products/xmas-sled.jpg" alt="아티나 2인용 눈썰매 (연출 이미지)" width="900" height="900" loading="eager" decoding="async">
           </picture>
-          <span class="num">03</span>
-          <span class="tag-on-img">2인용 국산</span>
         </span>
-        <span class="body">
-          <h3>아티나 2인용 눈썰매</h3>
-          <p class="desc">어른도 아이도 둘이 같이 탈 수 있는 2인용 눈썰매. 긴 줄이 달려 있어 끌고 다니기 편한 국산 썰매.</p>
-          <span class="meta">
-            <span class="price">16,830원<i>국산 2인용</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[009]</span>어른·아이 둘이 같이 타는 눈썰매</span>
+          <span class="desc">끌고 다니기 편한 긴 줄, 국산 2인용</span>
+          <span class="price">16,830원<i>국산 2인용</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
-  </ul>
-
-  <div class="section-head">
-    <div>
-      <span class="eyebrow">NEW PICKS</span>
-      <h2>이번 주 신기한 꿀템 <span>3</span></h2>
-    </div>
-    <span class="count">신기한 아이디어템</span>
-  </div>
-
-  <ul class="list">
-
-    <li>
-      <a class="card" href="https://link.coupang.com/a/jx1zKtlaO4" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="펀타스틱 자동 회오리 마그네틱 머그컵 450ml - 쿠팡에서 보기">
+    <li class="item" data-cat="idea">
+      <a class="row" href="https://link.coupang.com/a/jx1zKtlaO4" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="펀타스틱 자동 회오리 마그네틱 머그컵 450ml - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/mug-auto.webp" type="image/webp">
             <img src="assets/products/mug-auto.jpg" alt="펀타스틱 자동 회오리 마그네틱 머그컵 450ml" width="900" height="900" loading="lazy" decoding="async">
           </picture>
-          <span class="num">04</span>
-          <span class="tag-on-img">자동 회오리</span>
         </span>
-        <span class="body">
-          <h3>펀타스틱 자동 회오리 마그네틱 머그컵 450ml</h3>
-          <p class="desc">숟가락 없이 뚜껑 닫고 손잡이 버튼만 누르면 3초 만에 알아서 회오리 치며 섞어 주는 신기한 자력 머그컵.</p>
-          <span class="meta">
-            <span class="price">11,000원<i>450ml</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[008]</span>숟가락 없이 저어주는 머그컵</span>
+          <span class="desc">뚜껑 닫고 버튼만 누르면 자동 회오리</span>
+          <span class="price">11,000원<i>450ml</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
-    <li>
-      <a class="card" href="https://link.coupang.com/a/jx1BfLpojI" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="생활공식 미니 실링기 - 쿠팡에서 보기">
+    <li class="item" data-cat="idea">
+      <a class="row" href="https://link.coupang.com/a/jx1BfLpojI" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="생활공식 미니 실링기 - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/sealer-mini.webp" type="image/webp">
             <img src="assets/products/sealer-mini.jpg" alt="생활공식 미니 실링기" width="900" height="900" loading="lazy" decoding="async">
           </picture>
-          <span class="num">05</span>
-          <span class="tag-on-img">1초 밀봉</span>
         </span>
-        <span class="body">
-          <h3>생활공식 미니 실링기</h3>
-          <p class="desc">먹다 남은 과자 봉지를 집게 대신 1초 만에 열접착 밀봉해 주는 자취·주방 필수 미니 실러.</p>
-          <span class="meta">
-            <span class="price">12,800원<i>화이트</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[007]</span>남은 과자 봉지 1초 만에 밀봉</span>
+          <span class="desc">집게 대신 열접착, 자취 필수 미니 실러</span>
+          <span class="price">12,800원<i>화이트</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
-    <li>
-      <a class="card" href="https://link.coupang.com/a/jx1CxEJBzE" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="모바드 고압 컵 세척기 - 쿠팡에서 보기">
+    <li class="item" data-cat="idea">
+      <a class="row" href="https://link.coupang.com/a/jx1CxEJBzE" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="모바드 고압 컵 세척기 - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/cupwasher-jet.webp" type="image/webp">
             <img src="assets/products/cupwasher-jet.jpg" alt="모바드 고압 컵 세척기" width="900" height="900" loading="lazy" decoding="async">
           </picture>
-          <span class="num">06</span>
-          <span class="tag-on-img">고압 워터젯</span>
         </span>
-        <span class="body">
-          <h3>모바드 고압 컵 세척기</h3>
-          <p class="desc">수세미가 안 닿는 깊은 텀블러·젖병도 거꾸로 꾹 누르면 고압 물줄기가 단숨에 씻어 주는 싱크대 워터젯.</p>
-          <span class="meta">
-            <span class="price">21,900원<i>304 스테인리스</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[006]</span>텀블러 안쪽까지 고압 물줄기로</span>
+          <span class="desc">수세미가 안 닿는 깊은 컵도 한 번에</span>
+          <span class="price">21,900원<i>304 스테인리스</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
-  </ul>
-
-  <div class="section-head">
-    <div>
-      <span class="eyebrow">WINTER PICKS</span>
-      <h2>겨울 인기 꿀템 <span>5</span></h2>
-    </div>
-    <span class="count">겨울 시즌</span>
-  </div>
-
-  <ul class="list">
-
-    <li>
-      <a class="card" href="https://link.coupang.com/a/juLBiEsYto" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="미오닉 온듀오 충전식 손난로 - 쿠팡에서 보기">
-        <span class="thumb">
-          <picture>
-            <source srcset="assets/products/01-handwarmer.webp" type="image/webp">
-            <img src="assets/products/01-handwarmer.jpg" alt="미오닉 온듀오 충전식 손난로" width="900" height="900" loading="lazy" decoding="async">
-          </picture>
-          <span class="num">07</span>
-          <span class="tag-on-img">무선 충전식</span>
-        </span>
-        <span class="body">
-          <h3>미오닉 온듀오 충전식 손난로</h3>
-          <p class="desc">핫팩 살 필요 없이 충전해서 겨울 내내 쓰는 손난로. 가방에 하나 넣어두면 손 시릴 때 바로 꺼내 쓸 수 있어요.</p>
-          <span class="meta">
-            <span class="price">24,900원<i>무선 충전식</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
-        </span>
-      </a>
-    </li>
-
-    <li>
-      <a class="card" href="https://link.coupang.com/a/juLDjkcV6i" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="NNF 여성 니트카라 코트 패딩 - 쿠팡에서 보기">
-        <span class="thumb">
-          <picture>
-            <source srcset="assets/products/02-coat.webp" type="image/webp">
-            <img src="assets/products/02-coat.jpg" alt="NNF 여성 니트카라 코트 패딩" width="900" height="900" loading="lazy" decoding="async">
-          </picture>
-          <span class="num">08</span>
-          <span class="tag-on-img">겨울 코트</span>
-        </span>
-        <span class="body">
-          <h3>NNF 여성 니트카라 코트 패딩</h3>
-          <p class="desc">목까지 감싸주는 니트 카라가 달린 숏 패딩. 두꺼운 코트 없이도 출퇴근길이 포근해지는 2만 원대 아우터예요.</p>
-          <span class="meta">
-            <span class="price">21,000원<i>겨울 코트</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
-        </span>
-      </a>
-    </li>
-
-    <li>
-      <a class="card" href="https://link.coupang.com/a/juLE6Wy5zo" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="FITOJIM 여성 기모 와이드 팬츠 - 쿠팡에서 보기">
-        <span class="thumb">
-          <picture>
-            <source srcset="assets/products/03-pants.webp" type="image/webp">
-            <img src="assets/products/03-pants.jpg" alt="FITOJIM 여성 기모 와이드 팬츠" width="900" height="900" loading="lazy" decoding="async">
-          </picture>
-          <span class="num">09</span>
-          <span class="tag-on-img">기모 안감</span>
-        </span>
-        <span class="body">
-          <h3>FITOJIM 여성 기모 와이드 팬츠</h3>
-          <p class="desc">안쪽에 기모를 넣어 겨울에도 안 추운 와이드 팬츠. 레깅스 대신 편하게 입기 좋은 8,900원 가성비템이에요.</p>
-          <span class="meta">
-            <span class="price">8,900원<i>기모 안감</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
-        </span>
-      </a>
-    </li>
-
-    <li>
-      <a class="card" href="https://link.coupang.com/a/juLHlamDBc" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="박스비 플리스 바라클라바 넥워머 - 쿠팡에서 보기">
-        <span class="thumb">
-          <picture>
-            <source srcset="assets/products/04-neckwarmer.webp" type="image/webp">
-            <img src="assets/products/04-neckwarmer.jpg" alt="박스비 플리스 바라클라바 넥워머" width="900" height="900" loading="lazy" decoding="async">
-          </picture>
-          <span class="num">10</span>
-          <span class="tag-on-img">방한 넥워머</span>
-        </span>
-        <span class="body">
-          <h3>박스비 플리스 바라클라바 넥워머</h3>
-          <p class="desc">모자·목도리를 한 번에. 플리스 안감이라 자전거나 오토바이 탈 때 귀와 목을 통째로 감싸줘요.</p>
-          <span class="meta">
-            <span class="price">21,970원<i>방한 넥워머</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
-        </span>
-      </a>
-    </li>
-
-    <li>
-      <a class="card" href="https://link.coupang.com/a/juLI4V5mBE" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="메디힐 데일리 솔루션 마스크팩 30매 - 쿠팡에서 보기">
+    <li class="item" data-cat="popular">
+      <a class="row" href="https://link.coupang.com/a/juLI4V5mBE" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="메디힐 데일리 솔루션 마스크팩 30매 - 쿠팡에서 보기">
         <span class="thumb">
           <picture>
             <source srcset="assets/products/05-maskpack.webp" type="image/webp">
             <img src="assets/products/05-maskpack.jpg" alt="메디힐 데일리 솔루션 마스크팩 30매" width="900" height="900" loading="lazy" decoding="async">
           </picture>
-          <span class="num">11</span>
-          <span class="tag-on-img">30매 구성</span>
         </span>
-        <span class="body">
-          <h3>메디힐 데일리 솔루션 마스크팩 30매</h3>
-          <p class="desc">한 장에 700원꼴인 데일리 마스크팩 30매. 건조한 겨울 저녁 10분 루틴용으로 부담 없이 쓰기 좋아요.</p>
-          <span class="meta">
-            <span class="price">20,250원<i>30매 구성</i></span>
-            <span class="cta">쿠팡에서 보기 <span class="arr" aria-hidden="true">→</span></span>
-          </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[005]</span>한 장에 700원꼴, 30매 마스크팩</span>
+          <span class="desc">건조한 겨울 저녁 10분 루틴용</span>
+          <span class="price">20,250원<i>30매 구성</i></span>
         </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+
+    <li class="item" data-cat="popular">
+      <a class="row" href="https://link.coupang.com/a/juLHlamDBc" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="박스비 플리스 바라클라바 넥워머 - 쿠팡에서 보기">
+        <span class="thumb">
+          <picture>
+            <source srcset="assets/products/04-neckwarmer.webp" type="image/webp">
+            <img src="assets/products/04-neckwarmer.jpg" alt="박스비 플리스 바라클라바 넥워머" width="900" height="900" loading="lazy" decoding="async">
+          </picture>
+        </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[004]</span>모자·목도리 한 번에 넥워머</span>
+          <span class="desc">자전거·오토바이 탈 때 귀와 목까지</span>
+          <span class="price">21,970원<i>방한 넥워머</i></span>
+        </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+
+    <li class="item" data-cat="popular">
+      <a class="row" href="https://link.coupang.com/a/juLE6Wy5zo" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="FITOJIM 여성 기모 와이드 팬츠 - 쿠팡에서 보기">
+        <span class="thumb">
+          <picture>
+            <source srcset="assets/products/03-pants.webp" type="image/webp">
+            <img src="assets/products/03-pants.jpg" alt="FITOJIM 여성 기모 와이드 팬츠" width="900" height="900" loading="lazy" decoding="async">
+          </picture>
+        </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[003]</span>레깅스 대신 입는 기모 팬츠</span>
+          <span class="desc">안쪽 기모로 겨울에도 안 추워요</span>
+          <span class="price">8,900원<i>기모 안감</i></span>
+        </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+
+    <li class="item" data-cat="popular">
+      <a class="row" href="https://link.coupang.com/a/juLDjkcV6i" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="NNF 여성 니트카라 코트 패딩 - 쿠팡에서 보기">
+        <span class="thumb">
+          <picture>
+            <source srcset="assets/products/02-coat.webp" type="image/webp">
+            <img src="assets/products/02-coat.jpg" alt="NNF 여성 니트카라 코트 패딩" width="900" height="900" loading="lazy" decoding="async">
+          </picture>
+        </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[002]</span>목까지 감싸는 니트 카라 숏패딩</span>
+          <span class="desc">두꺼운 코트 없이 출퇴근길 포근</span>
+          <span class="price">21,000원<i>겨울 코트</i></span>
+        </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+
+    <li class="item" data-cat="popular">
+      <a class="row" href="https://link.coupang.com/a/juLBiEsYto" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="미오닉 온듀오 충전식 손난로 - 쿠팡에서 보기">
+        <span class="thumb">
+          <picture>
+            <source srcset="assets/products/01-handwarmer.webp" type="image/webp">
+            <img src="assets/products/01-handwarmer.jpg" alt="미오닉 온듀오 충전식 손난로" width="900" height="900" loading="lazy" decoding="async">
+          </picture>
+        </span>
+        <span class="txt">
+          <span class="ttl"><span class="num">[001]</span>핫팩 없이 쓰는 충전식 손난로</span>
+          <span class="desc">겨울 내내 다시 쓰는 무선 손난로</span>
+          <span class="price">24,900원<i>무선 충전식</i></span>
+        </span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
 
   </ul>
 
-  <p class="price-note">가격·재고는 판매처 기준이라 변동될 수 있어요.<br>새 꿀템은 매주 업데이트됩니다 ✨</p>
+  <p class="note">가격·재고는 판매처 기준이라 변동될 수 있어요.<br>새 꿀템은 매일 업데이트됩니다 ✨</p>
 
   <footer class="foot">
     <div class="fb">꿀템저장소 <span class="spark" aria-hidden="true">✦</span></div>
-    <p>인기 리뷰로 화제인 살림·자취 꿀템만 골라 담았습니다.</p>
-    <p class="law">※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>상품 정보·가격은 판매처 사정에 따라 달라질 수 있습니다.</p>
+    <p class="law">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>상품 정보·가격은 판매처 사정에 따라 달라질 수 있습니다.</p>
   </footer>
 
 </div>
+<script>
+  (function () {
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+    var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
+    function apply(filter) {
+      items.forEach(function (item) {
+        var show = filter === 'all' || item.getAttribute('data-cat') === filter;
+        if (show) { item.removeAttribute('hidden'); } else { item.setAttribute('hidden', ''); }
+      });
+    }
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === chip)); });
+        apply(chip.getAttribute('data-filter'));
+      });
+    });
+  })();
+</script>
 </body>
 </html>
